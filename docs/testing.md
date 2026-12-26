@@ -23,12 +23,12 @@ Build fixtures using [Flatpak Builder](https://docs.flatpak.org/en/latest/flatpa
 | HOST-02 | File association, URI and D-Bus activation | Correct app starts through supported entry points with the same policy. |
 | SRC-01 | Existing remote, new remote and each imported file type | Remote trust and app permissions are handled separately. Missing runtimes are actionable. |
 | SRC-02 | Two remotes with the same app ID, source/branch change | The expected source wins; grants only follow approved identity and scope rules. |
-| POL-01 | Approve one grant, reject another, or cancel the review | Approved scope works, denied scope fails, and cancel creates no grant. |
-| POL-02 | Reopen app and reboot the machine | Standing approvals and denials still apply from the first activation. |
-| POL-03 | Update changing read to write, child to parent, or adding a device | The expansion needs approval. A restricted update retains the intended cap. |
-| POL-04 | Update removes a permission; attempt rollback | Removed exposure stays removed unless explicitly and separately approved. |
-| POL-05 | Store, CLI, scheduled updates, alternate launcher and overridden app context | The final cap holds on all advertised routes. Test the sandbox with a benign protected fixture. |
-| POL-06 | Storage unavailable, interrupted deployment, delayed decision, concurrently revoked grant | At no point does an app activate with unauthorized rights. Recovery rechecks revision and decisions. |
+| POL-01 | Turn off one permission in Settings | The app loses that access, keeps the rest, and undo restores it. |
+| POL-02 | Reopen the app and reboot | Refusals still apply from the first start. |
+| POL-03 | Update changing read to write, child to parent, adding a device, a bus name or an unknown permission | The update waits for approval. Other apps still update. |
+| POL-04 | Update removes or changes a permission the person refused; then roll back | The refusal still holds. |
+| POL-05 | Store, automatic update, command line, rename by the publisher | Wider access never arrives without approval on the routes you advertise. |
+| POL-06 | Network drop, full disk, cancel, crash of the service | Nothing is half-installed; the queue recovers. |
 | POL-07 | Two local accounts, same app installed in multiple scopes | Access follows the correct account, source and installation. |
 | PORT-01 | File picker, save, reopen, revoke; separate direct folder grant | Effective access and independent paths match the UI. |
 | PORT-02 | Screen or camera session starts, stops or ends at logout | No lingering active stream. Standing decisions and scoped expiration behave as described. |

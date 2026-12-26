@@ -9,6 +9,12 @@
 3. For shared installations, verify the Flatpak system helper, service activation, and Polkit authorization. System installation authorization and a user's consent to expose their files or devices are separate decisions. For user installs, confirm the normal unprivileged workflow.
 4. Support the standard user and system installation layouts. If offering named system installations, expose their name and location where relevant. Test collisions when the same app is present in multiple scopes. When launching a specific Store entry, preserve its intended scope, ref and branch.
 
+## Keep Flatpak itself patched
+
+The sandbox is only as good as the installed Flatpak and bubblewrap. A stable distribution release can lag behind upstream security fixes. Compare the packaged versions with the upstream [Flatpak advisories](https://github.com/flatpak/flatpak/security/advisories) and your distribution's security tracker, decide where fixes will come from, and check this before every release.
+
+On a shared computer, remove unused runtimes with care: one account cannot see which runtimes another account's apps still need.
+
 ## Integrate the session
 
 - Propagate the application export paths to `XDG_DATA_DIRS` for the shell and D-Bus activation environment. The usual exports are under `/var/lib/flatpak/exports/share` and `$XDG_DATA_HOME/flatpak/exports/share`. Include configured installations where applicable. Log in again after altering session setup.
