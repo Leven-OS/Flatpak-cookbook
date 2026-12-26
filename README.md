@@ -1,12 +1,12 @@
 # Flatpak Integration Cookbook
 
-Build a Linux distribution that installs, runs, updates, and manages standard Flatpaks with a consistent permissions experience. This cookbook is for distribution maintainers, desktop and Store developers, and implementation agents.
+Build a Linux distribution that installs, runs, updates, and manages standard Flatpaks with a consistent permissions experience.
 
 The portable guides use Fedora Workstation with GNOME on Wayland as a reference profile. Choose the distribution, desktop, Store, and deployment model that fit your project. The consent-managed profile keeps explicit grants and denials across restarts, applies them before launch, and requires approval before an update can add access.
 
 | Start here | Use it to |
 |---|---|
-| [Implementation roadmap](docs/implementation.md) | Give an agent a concrete assignment, milestones, required outputs, and release gates. |
+| [Implementation roadmap](docs/implementation.md) | Choose an integration profile, plan the work, and verify release readiness. |
 | [Host and desktop integration](docs/host.md) | Package Flatpak and connect the shell, desktop sessions, GPU drivers, audio, and portal backends. |
 | [Repositories, catalog, and lifecycle](docs/distribution.md) | Handle remotes, AppStream, runtimes, bundles, offline installs, repairs, and updates. |
 | [Permissions and enforcement](docs/permissions.md) | Specify consent, durable decisions, revocation, and the final sandbox policy. |

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Reference profile](../profiles/fedora-gnome-wayland.md) · [Acceptance tests](testing.md)
 
-## Assignment
+## Scope and starting point
 
 Integrate upstream Flatpak into a bootable Linux desktop image and deliver a management surface for installed apps, runtimes, updates, and permissions. Review the target project's build instructions and existing desktop, packaging, security, and Store decisions before writing code. Use the [profile template](../templates/profile.md) to record unresolved choices. Use the [reference profile](../profiles/fedora-gnome-wayland.md) for a disposable baseline when a target is unspecified.
 
