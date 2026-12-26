@@ -1,3 +1,5 @@
+![Flatpak Cookbook by LevenOS — Tux holding the Flatpak logo above a stack of packages](assets/header.svg)
+
 # Flatpak Integration Cookbook
 
 Build a Linux distribution that installs, runs, updates, and manages standard Flatpaks with a consistent permissions experience.
