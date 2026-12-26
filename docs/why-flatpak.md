@@ -25,7 +25,7 @@ Flatpak runs applications. Flathub is one repository that distributes them. A sy
 
 | Distribution | Flatpak availability | Setup or project notes |
 |---|---|---|
-| **LevenOS** | Integration target | [The LevenOS cookbook](implementation.md) describes the planned Store, permission review, and compatibility checks. |
+| **LevenOS** | In development | [This cookbook](implementation.md) grows out of its Store and permission work. |
 | AlmaLinux | Included with GNOME on 8 and later | [Enable Flathub](https://flathub.org/en/setup/AlmaLinux) |
 | elementary OS | Built in since 5.1 | [Open a Flatpak reference with Sideload](https://flathub.org/en/setup/elementary%20OS) |
 | Endless OS | Built in since 3.0.0 | [Setup guide](https://flathub.org/en/setup/Endless%20OS) |
@@ -57,7 +57,7 @@ The version numbers indicate when support became available. Check the target rel
 - **Download size.** The first app on a runtime branch may require a large download. Show the complete transaction estimate and identify shared dependencies in the [Store](store.md).
 - **Maintenance.** Runtime updates cover libraries supplied by that runtime. Publishers need to update bundled copies separately. Track [end-of-life runtimes and replacements](distribution.md).
 - **Desktop features.** File selection, printing, and screen sharing depend on the application and the desktop's [portal backends](portals.md). Test them in each supported session.
-- **Permission boundaries.** A broad static grant can give an app direct access to a folder even after a document grant is revoked. This cookbook's [consent-managed profile](permissions.md) adds persistent decisions and checks for expanded access during updates. These are distribution design choices.
+- **Permission boundaries.** A broad static grant can give an app direct access to a folder even after a document grant is revoked. This cookbook recommends showing access in plain language and asking when an update [widens it](permissions.md). These are distribution design choices.
 - **Host integration.** Drivers, system services, and device rules belong in the host integration plan. For an app that depends on a host toolchain or helper, test the full workflow before deciding how to package it.
 
 ## Try it on a clean installation

@@ -4,15 +4,15 @@
 
 Build a Linux distribution that installs, runs, updates, and manages standard Flatpaks with a consistent permissions experience.
 
-The portable guides use Fedora Workstation with GNOME on Wayland as a reference profile. Choose the distribution, desktop, Store, and deployment model that fit your project. The consent-managed profile keeps explicit grants and denials across restarts, applies them before launch, and requires approval before an update can add access.
+The portable guides use Fedora Workstation with GNOME on Wayland as a reference profile. Choose the distribution, desktop, Store, and deployment model that fit your project. The recommended approach works with unmodified upstream Flatpak: show what an app can reach, let people change it later, and ask only when an update widens access.
 
 | Start here | Use it to |
 |---|---|
 | [Why support Flatpak?](docs/why-flatpak.md) | Explore the benefits, trade-offs, and setup options across Linux distributions. |
-| [Implementation roadmap](docs/implementation.md) | Choose an integration profile, plan the work, and verify release readiness. |
+| [Implementation roadmap](docs/implementation.md) | Plan the work and verify release readiness. |
 | [Host and desktop integration](docs/host.md) | Package Flatpak and connect the shell, desktop sessions, GPU drivers, audio, and portal backends. |
 | [Repositories, catalog, and lifecycle](docs/distribution.md) | Handle remotes, AppStream, runtimes, bundles, offline installs, repairs, and updates. |
-| [Permissions and enforcement](docs/permissions.md) | Specify consent, durable decisions, revocation, and the final sandbox policy. |
+| [Permissions](docs/permissions.md) | What to show, when to ask, and what counts as wider access. |
 | [Desktop portals](docs/portals.md) | Audit interfaces, implement prompts, and manage live sessions and remembered grants. |
 | [App Store implementation](docs/store.md) | Adapt GNOME Software or KDE Discover, or build a client using libflatpak. |
 | [Compatibility and acceptance](docs/testing.md) | Verify real access, installer entry points, restart behavior, migration, and hardware coverage. |

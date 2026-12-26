@@ -15,7 +15,7 @@
 | Remotes, trust and source conflict rules | TBD |
 | Unattended updates and EOL behavior | TBD |
 | Denial behavior and sandbox baseline | TBD |
-| Policy storage and final enforcement point | TBD |
+| What enforces permissions and where refusals are stored | TBD |
 | Reinstall, migration, recovery and rollback | TBD |
 | Architectures and physical hardware covered | TBD |
 | Build instructions and test remote | TBD |
