@@ -7,4 +7,4 @@ Start with the [roadmap](docs/implementation.md) and [upstream references](docs/
 - Separate a requirement of the consent-managed profile from a recommended default or a configurable product choice.
 - For upstream behavior, link the API or documentation and record the component version used to verify it. Use the [profile template](templates/profile.md) and [release evidence template](templates/release-evidence.md).
 - For a new desktop or distribution, document how it differs from the [reference profile](profiles/fedora-gnome-wayland.md) and run its acceptance cases. Report missing hardware or backend coverage as unverified.
-- Run `node scripts/check-links.mjs` from the repository root before submitting a change. For security-sensitive topics, use local synthetic fixtures and omit private paths, device identifiers, and authentication material from published reports.
+- For security-sensitive topics, use local synthetic fixtures and omit private paths, device identifiers, and authentication material from published reports.
