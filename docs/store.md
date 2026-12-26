@@ -28,6 +28,12 @@
 
 Use plain labels such as “Read files in Documents” or “Restart the app to apply this change.”
 
+## One list of installed software
+
+People do not care how a program arrived. Show everything in one place, both in the store and in Settings: Flatpaks installed by the store or from the command line, and the distribution's own packages, including ones installed by hand. Offer the same actions where the format allows them, and say so where it does not.
+
+Mark apps that are an essential part of the system. Before removing one, warn that removing it is not recommended and say what would stop working.
+
 ## Downloads that go wrong
 
 - **A network outage is not an error.** Wait and resume on your own: after a few seconds, then every minute, and as soon as the network returns. Report an error only after a long while (we use half an hour). Cancel works at any time.
