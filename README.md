@@ -19,6 +19,7 @@ The portable guides use Fedora Workstation with GNOME on Wayland as a reference 
 | [Operations and publishing](docs/operations.md) | Diagnose failures, maintain images, and publish application repositories. |
 | [Reference profile](profiles/fedora-gnome-wayland.md) | Start with a concrete Fedora/Wayland lab and adapt it to another host. |
 | [Reusable templates](templates/README.md) | Record profile choices, portal contracts, and release evidence. |
+| [Optional integration skill](skills/README.md) | Install the portable checklist and offline references. |
 | [Upstream references](docs/references.md) | Look up specification details and behavior for the versions you ship. |
 
 **Compatibility target.** Support upstream Flatpak refs, remotes, runtimes, and application packages without requiring repackaging. Record working behavior per desktop, architecture, runtime, device, and permission selection. A package can install successfully while a feature remains unavailable because a grant was declined or a backend is missing.
