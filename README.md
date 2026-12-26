@@ -8,6 +8,7 @@ The portable guides use Fedora Workstation with GNOME on Wayland as a reference 
 
 | Start here | Use it to |
 |---|---|
+| [Why support Flatpak?](docs/why-flatpak.md) | Explore the benefits, trade-offs, and setup options across Linux distributions. |
 | [Implementation roadmap](docs/implementation.md) | Choose an integration profile, plan the work, and verify release readiness. |
 | [Host and desktop integration](docs/host.md) | Package Flatpak and connect the shell, desktop sessions, GPU drivers, audio, and portal backends. |
 | [Repositories, catalog, and lifecycle](docs/distribution.md) | Handle remotes, AppStream, runtimes, bundles, offline installs, repairs, and updates. |
